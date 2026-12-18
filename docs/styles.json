@@ -9,84 +9,21 @@
     }
   },
   {
-    "image": "https://exlinetr.github.io/beard/styles/corporate.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Corporate Beard' which is a neatly groomed full beard of short length with sharp cheek lines, in an office style, high quality portrait.",
+    "image": "https://exlinetr.github.io/beard/styles/heavy_stubble.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a dense 'Heavy Stubble' with 7-10 days of even growth across the cheeks, jaw, chin and upper lip, a clean neck line and soft natural cheek line, realistic photography.",
     "name": {
-      "en": "Corporate Beard",
-      "tr": "Kurumsal Sakal",
-      "de": "Business-Bart"
+      "en": "Heavy Stubble",
+      "tr": "Uzun Kirli Sakal",
+      "de": "Dichter Dreitagebart"
     }
   },
   {
-    "image": "https://exlinetr.github.io/beard/styles/beardstache.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Beardstache', featuring a heavy prominent mustache paired with a thick stubble beard, for a modern trendy look.",
+    "image": "https://exlinetr.github.io/beard/styles/full_beard.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a medium-length 'Full Beard' with thick, even coverage across the cheeks, jawline, chin and connected mustache, neatly trimmed edges and a natural rounded shape, realistic photography.",
     "name": {
-      "en": "Beardstache",
-      "tr": "Bıyık ve Kirli Sakal",
-      "de": "Beardstache"
-    }
-  },
-  {
-    "image": "https://exlinetr.github.io/beard/styles/ducktail.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a well-groomed 'Ducktail' beard, a full beard tapering to a point at the chin, resembling a duck's tail.",
-    "name": {
-      "en": "Ducktail",
-      "tr": "Ördek Kuyruğu",
-      "de": "Entenschwanz-Bart"
-    }
-  },
-  {
-    "image": "https://exlinetr.github.io/beard/styles/goatee.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a classic 'Goatee', with hair only on the chin, clean-shaven cheeks and upper lip, for a minimalist facial hair style.",
-    "name": {
-      "en": "Goatee",
-      "tr": "Keçi Sakalı",
-      "de": "Ziegenbart"
-    }
-  },
-  {
-    "image": "https://exlinetr.github.io/beard/styles/garibaldi.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Garibaldi' beard, featuring a wide and rounded bottom, full and natural growth, a connected thick mustache, and a rugged appearance.",
-    "name": {
-      "en": "Garibaldi",
-      "tr": "Garibaldi",
-      "de": "Garibaldi-Bart"
-    }
-  },
-  {
-    "image": "https://exlinetr.github.io/beard/styles/circle_beard.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a neatly trimmed 'Circle Beard', where the mustache and chin beard are joined to form a circle around the mouth.",
-    "name": {
-      "en": "Circle Beard",
-      "tr": "Tam Keçi Sakalı",
-      "de": "Rund-um-den-Mund-Bart"
-    }
-  },
-  {
-    "image": "https://exlinetr.github.io/beard/styles/lumberjack.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a thick, full 'Lumberjack' beard, long and rugged, with an outdoorsy aesthetic and dense facial hair.",
-    "name": {
-      "en": "Lumberjack",
-      "tr": "Oduncu Sakalı",
-      "de": "Holzfäller-Bart"
-    }
-  },
-  {
-    "image": "https://exlinetr.github.io/beard/styles/bandholz.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Bandholz' beard, an extra long and full beard with massive volume and a naturally integrated mustache, for an epic beard style.",
-    "name": {
-      "en": "Bandholz",
-      "tr": "Bandholz",
-      "de": "Bandholz-Bart"
-    }
-  },
-  {
-    "image": "https://exlinetr.github.io/beard/styles/tapered.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Tapered Beard', where facial hair fades from short sideburns to a fuller chin, in a professional fade style.",
-    "name": {
-      "en": "Tapered Beard",
-      "tr": "Tapered Sakal",
-      "de": "Verlaufender Bart"
+      "en": "Full Beard",
+      "tr": "Dolgun Sakal",
+      "de": "Vollbart"
     }
   },
   {
@@ -99,12 +36,57 @@
     }
   },
   {
-    "image": "https://exlinetr.github.io/beard/styles/hollywoodian.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Hollywoodian' beard, which is a full beard on the jaw and chin with disconnected sideburns, in a vintage movie star style.",
+    "image": "https://exlinetr.github.io/beard/styles/corporate.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Corporate Beard' which is a neatly groomed full beard of short length with sharp cheek lines, in an office style, high quality portrait.",
     "name": {
-      "en": "Hollywoodian",
-      "tr": "Hollywood Sakalı",
-      "de": "Hollywood-Bart"
+      "en": "Corporate Beard",
+      "tr": "Kurumsal Sakal",
+      "de": "Business-Bart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/faded_beard.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a short 'Faded Beard' that blends seamlessly from skin-short at the sideburns into a fuller, well-groomed beard on the jaw and chin, with crisp barber-style lines, realistic photography.",
+    "name": {
+      "en": "Faded Beard",
+      "tr": "Degrade Sakal",
+      "de": "Fade-Bart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/goatee.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a classic 'Goatee', with hair only on the chin, clean-shaven cheeks and upper lip, for a minimalist facial hair style.",
+    "name": {
+      "en": "Goatee",
+      "tr": "Keçi Sakalı",
+      "de": "Ziegenbart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/clean_shaven.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a completely 'Clean Shaven' face with no beard, no stubble and no mustache, smooth natural skin with visible pores where the beard was, realistic photography.",
+    "name": {
+      "en": "Clean Shaven",
+      "tr": "Sinekkaydı",
+      "de": "Glattrasiert"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/lineup_beard.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a short, dense 'Line-Up Beard' with razor-sharp, perfectly straight cheek lines and a crisp neckline, barber-shop precision edges, realistic photography.",
+    "name": {
+      "en": "Line-Up Beard",
+      "tr": "Keskin Hatlı Sakal",
+      "de": "Konturierter Bart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/circle_beard.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a neatly trimmed 'Circle Beard', where the mustache and chin beard are joined to form a circle around the mouth.",
+    "name": {
+      "en": "Circle Beard",
+      "tr": "Tam Keçi Sakalı",
+      "de": "Rund-um-den-Mund-Bart"
     }
   },
   {
@@ -117,6 +99,33 @@
     }
   },
   {
+    "image": "https://exlinetr.github.io/beard/styles/beardstache.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Beardstache', featuring a heavy prominent mustache paired with a thick stubble beard, for a modern trendy look.",
+    "name": {
+      "en": "Beardstache",
+      "tr": "Bıyık ve Kirli Sakal",
+      "de": "Beardstache"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/lumberjack.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a thick, full 'Lumberjack' beard, long and rugged, with an outdoorsy aesthetic and dense facial hair.",
+    "name": {
+      "en": "Lumberjack",
+      "tr": "Oduncu Sakalı",
+      "de": "Holzfäller-Bart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/tapered.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Tapered Beard', where facial hair fades from short sideburns to a fuller chin, in a professional fade style.",
+    "name": {
+      "en": "Tapered Beard",
+      "tr": "Tapered Sakal",
+      "de": "Verlaufender Bart"
+    }
+  },
+  {
     "image": "https://exlinetr.github.io/beard/styles/bablo.jpg",
     "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Balbo' beard, featuring a disconnected mustache and a wide chin beard, no sideburns, sharp edges, and modern styling.",
     "name": {
@@ -126,12 +135,75 @@
     }
   },
   {
-    "image": "https://exlinetr.github.io/beard/styles/verdi.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Verdi' beard style, which is a short rounded beard with a prominent, waxed curled handlebar mustache, for a sophisticated look, with detailed facial hair.",
+    "image": "https://exlinetr.github.io/beard/styles/extended_goatee.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to an 'Extended Goatee': a mustache and chin beard that extend along the lower jawline, with clean-shaven cheeks and no sideburns, realistic photography.",
     "name": {
-      "en": "Verdi",
-      "tr": "Verdi",
-      "de": "Verdi-Bart"
+      "en": "Extended Goatee",
+      "tr": "Uzun Keçi Sakalı",
+      "de": "Erweiterter Ziegenbart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/hollywoodian.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Hollywoodian' beard, which is a full beard on the jaw and chin with disconnected sideburns, in a vintage movie star style.",
+    "name": {
+      "en": "Hollywoodian",
+      "tr": "Hollywood Sakalı",
+      "de": "Hollywood-Bart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/ducktail.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a well-groomed 'Ducktail' beard, a full beard tapering to a point at the chin, resembling a duck's tail.",
+    "name": {
+      "en": "Ducktail",
+      "tr": "Ördek Kuyruğu",
+      "de": "Entenschwanz-Bart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/sunnah_beard.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a full, natural fist-length 'Sunnah Beard' on the cheeks, jaw and chin, with the mustache trimmed very short above the upper lip, realistic photography.",
+    "name": {
+      "en": "Sunnah Beard",
+      "tr": "Sünnet Sakal",
+      "de": "Sunna-Bart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/chin_strap.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a thin 'Chin Strap' beard: a narrow, sharply defined line of short hair running from the sideburns along the jawline and around the chin, with clean-shaven cheeks and no mustache, realistic photography.",
+    "name": {
+      "en": "Chin Strap",
+      "tr": "Çene Hattı Sakal",
+      "de": "Kinnriemenbart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/long_beard.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a very long, full, well-groomed 'Long Beard' reaching down to the chest, with a full mustache, realistic photography.",
+    "name": {
+      "en": "Long Beard",
+      "tr": "Uzun Sakal",
+      "de": "Langer Bart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/viking_beard.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a long, thick 'Viking Beard' reaching the upper chest, with a full mustache and one neat braid in the center of the beard, realistic photography.",
+    "name": {
+      "en": "Viking Beard",
+      "tr": "Viking Sakalı",
+      "de": "Wikingerbart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/garibaldi.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Garibaldi' beard, featuring a wide and rounded bottom, full and natural growth, a connected thick mustache, and a rugged appearance.",
+    "name": {
+      "en": "Garibaldi",
+      "tr": "Garibaldi",
+      "de": "Garibaldi-Bart"
     }
   },
   {
@@ -162,12 +234,57 @@
     }
   },
   {
+    "image": "https://exlinetr.github.io/beard/styles/petit.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Petit Goatee', which is a very small and narrow patch of hair at the center of the chin.",
+    "name": {
+      "en": "Petit Goatee",
+      "tr": "Küçük Keçi Sakalı",
+      "de": "Kleiner Ziegenbart"
+    }
+  },
+  {
     "image": "https://exlinetr.github.io/beard/styles/mutton_chops.jpg",
     "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to classic 'Mutton Chops', which are long sideburns extending to the corners of the mouth, with a clean-shaven chin, in a 19th-century style.",
     "name": {
       "en": "Mutton Chops",
       "tr": "Mutton Chops",
       "de": "Koteletten"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/bandholz.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Bandholz' beard, an extra long and full beard with massive volume and a naturally integrated mustache, for an epic beard style.",
+    "name": {
+      "en": "Bandholz",
+      "tr": "Bandholz",
+      "de": "Bandholz-Bart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/verdi.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Verdi' beard style, which is a short rounded beard with a prominent, waxed curled handlebar mustache, for a sophisticated look, with detailed facial hair.",
+    "name": {
+      "en": "Verdi",
+      "tr": "Verdi",
+      "de": "Verdi-Bart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/spade_beard.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a full 'Spade Beard' of medium-long length, with straight sides and a flat, squared-off bottom edge shaped like a spade, plus a full mustache, realistic photography.",
+    "name": {
+      "en": "Spade Beard",
+      "tr": "Kürek Sakal",
+      "de": "Spatenbart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/horseshoe.jpg",
+    "prompt": "Updating the mustache style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Horseshoe' mustache, a thick mustache with vertical extensions growing down to the jawline, in a biker style.",
+    "name": {
+      "en": "Horseshoe",
+      "tr": "At Nalı Bıyık",
+      "de": "Hufeisen-Schnurrbart"
     }
   },
   {
@@ -180,12 +297,21 @@
     }
   },
   {
-    "image": "https://exlinetr.github.io/beard/styles/horseshoe.jpg",
-    "prompt": "Updating the mustache style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Horseshoe' mustache, a thick mustache with vertical extensions growing down to the jawline, in a biker style.",
+    "image": "https://exlinetr.github.io/beard/styles/soul.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Soul Patch', a small patch of hair just below the lower lip, with a clean-shaven face, for a minimalist style.",
     "name": {
-      "en": "Horseshoe",
-      "tr": "At Nalı Bıyık",
-      "de": "Hufeisen-Schnurrbart"
+      "en": "Soul Patch",
+      "tr": "Soul Patch",
+      "de": "Fliege"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/pencil_mustache.jpg",
+    "prompt": "Updating the mustache style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a very narrow line of hair above the upper lip, a thin 'Pencil Mustache', with a clean-shaven face, for a classic vintage look.",
+    "name": {
+      "en": "Pencil Mustache",
+      "tr": "Kalem Bıyık",
+      "de": "Bleistiftbart"
     }
   },
   {
@@ -207,21 +333,30 @@
     }
   },
   {
+    "image": "https://exlinetr.github.io/beard/styles/french_fork.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a long 'French Fork' beard whose lower part is neatly split into two distinct pointed prongs below the chin, with a full mustache, realistic photography.",
+    "name": {
+      "en": "French Fork",
+      "tr": "Çatal Sakal",
+      "de": "Gabelbart"
+    }
+  },
+  {
+    "image": "https://exlinetr.github.io/beard/styles/fu_manchu.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Fu Manchu' mustache with long, thin ends hanging straight down past the chin, with the rest of the face clean-shaven, realistic photography.",
+    "name": {
+      "en": "Fu Manchu",
+      "tr": "Fu Manchu Bıyık",
+      "de": "Fu-Manchu-Bart"
+    }
+  },
+  {
     "image": "https://exlinetr.github.io/beard/styles/sparrow.jpg",
     "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to 'The Sparrow' beard, which is a mustache combined with a soul patch and two braided chin strands, in a pirate-inspired look.",
     "name": {
       "en": "The Sparrow",
       "tr": "Sparrow Sakalı",
       "de": "Sparrow-Bart"
-    }
-  },
-  {
-    "image": "https://exlinetr.github.io/beard/styles/pencil_mustache.jpg",
-    "prompt": "Updating the mustache style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a very narrow line of hair above the upper lip, a thin 'Pencil Mustache', with a clean-shaven face, for a classic vintage look.",
-    "name": {
-      "en": "Pencil Mustache",
-      "tr": "Kalem Bıyık",
-      "de": "Bleistiftbart"
     }
   },
   {
@@ -234,12 +369,12 @@
     }
   },
   {
-    "image": "https://exlinetr.github.io/beard/styles/painter_brush.jpg",
-    "prompt": "Updating the mustache style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a thick and slightly rounded 'Painter's Brush' mustache, for a neat and clean aesthetic.",
+    "image": "https://exlinetr.github.io/beard/styles/dali_mustache.jpg",
+    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a thin, waxed 'Dali Mustache' with long, narrow ends curled sharply upward, with the rest of the face clean-shaven, realistic photography.",
     "name": {
-      "en": "Painter's Brush",
-      "tr": "Ressam Bıyığı",
-      "de": "Malerpinsel-Bart"
+      "en": "Dali Mustache",
+      "tr": "Dalí Bıyığı",
+      "de": "Dalí-Schnurrbart"
     }
   },
   {
@@ -252,21 +387,12 @@
     }
   },
   {
-    "image": "https://exlinetr.github.io/beard/styles/soul.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Soul Patch', a small patch of hair just below the lower lip, with a clean-shaven face, for a minimalist style.",
+    "image": "https://exlinetr.github.io/beard/styles/painter_brush.jpg",
+    "prompt": "Updating the mustache style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a thick and slightly rounded 'Painter's Brush' mustache, for a neat and clean aesthetic.",
     "name": {
-      "en": "Soul Patch",
-      "tr": "Soul Patch",
-      "de": "Fliege"
-    }
-  },
-  {
-    "image": "https://exlinetr.github.io/beard/styles/petit.jpg",
-    "prompt": "Updating the beard style of the person in the image while maintaining their current facial features, expression, and the overall composition of the photo, to a 'Petit Goatee', which is a very small and narrow patch of hair at the center of the chin.",
-    "name": {
-      "en": "Petit Goatee",
-      "tr": "Küçük Keçi Sakalı",
-      "de": "Kleiner Ziegenbart"
+      "en": "Painter's Brush",
+      "tr": "Ressam Bıyığı",
+      "de": "Malerpinsel-Bart"
     }
   }
 ]
